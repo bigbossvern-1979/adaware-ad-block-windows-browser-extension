@@ -1,0 +1,1 @@
+# adaware-ad-block-windows-browser-extension
